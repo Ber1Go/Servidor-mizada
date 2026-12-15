@@ -1,0 +1,2 @@
+# Servidor-mizada
+serve minecraft
